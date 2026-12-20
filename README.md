@@ -82,3 +82,10 @@ int main(void) {
 }
 
 ```
+
+The output obtained is :
+
+```C
+Entity address : 0x7fffac77d2f0
+Player address : 0x7fffac77d2f0
+```
