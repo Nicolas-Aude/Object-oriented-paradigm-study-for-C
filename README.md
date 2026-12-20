@@ -7,7 +7,7 @@ Unlike its successor, C++, the C language was not originally designed for an obj
 # Main ideas
 Here, we will look at how to emulate the concepts of abstraction, encapsulation, inheritance, and polymorphism.
 
-'''C
+```C
 typedef struct Entity Entity;
 
 struct Entity {
@@ -20,4 +20,4 @@ void move(int x, int y, Entity * self) {
     (self->x) += x;
     (self->y) += y;
 }
-'''
+```
