@@ -89,3 +89,37 @@ The output obtained is :
 Entity address : 0x7fffac77d2f0
 Player address : 0x7fffac77d2f0
 ```
+
+This will allow us to create Entity-type structures using structures that "inherit" from them. Here is an example :
+
+```C
+#include <stdlib.h>
+#include <stdio.h>
+
+typedef struct Entity Entity;
+
+struct Entity {
+    int x, y;
+
+    void (*update)(Entity *self);
+    void (*destroy)(Entity *self);
+};
+
+typedef struct {
+    Entity entity;
+    int points;
+} Player;
+
+int main(void) {
+    Player player = {
+        .entity.x = 0,
+        .entity.y = 0,
+        .points = 100
+    };
+
+    Entity * target = (Entity *) &player;
+    printf("An entity with a player score (score : %d)\n",((Player *) target) -> points);
+
+    return EXIT_SUCCESS;
+}
+```
