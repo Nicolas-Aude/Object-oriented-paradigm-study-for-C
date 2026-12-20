@@ -148,3 +148,4 @@ We will start by associating each structure with a .c file and a .h file, in ord
     ├── Player.c
     └── main.c
 ```
+One approach is to make each structure instantiable only via a constructor.
