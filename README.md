@@ -29,10 +29,6 @@ void move(int x, int y, Entity * self) {
 One initial idea is that a structure which inherits from another should contain an instance of the class from which it inherits.
 For example, let's take a Player class that inherits from an Entity class.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ```C
 typedef struct Entity Entity;
 
@@ -48,8 +44,6 @@ typedef struct {
     int points;
 } Player;
 ```
-</td>
-<td width="100%" valign="top">
     
 ```mermaid
 classDiagram
@@ -63,6 +57,4 @@ classDiagram
     class Player {
     }
 ```mermaid
-</td>
-</tr>
-</table>
+
