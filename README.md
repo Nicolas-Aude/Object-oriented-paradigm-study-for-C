@@ -24,7 +24,7 @@ void move(int x, int y, Entity * self) {
 }
 ```
 
-## Inheritance & polymorphism
+## Inheritance
 "Always prefer composition over inheritance" initially, we will treat the two as effectively the same.
 One initial idea is that a structure which inherits from another should contain an instance of the class from which it inherits.
 For example, let's take a Player class that inherits from an Entity class.
@@ -44,4 +44,6 @@ typedef struct {
     int points;
 } Player;
 ```
+
+## Polymorphism
 
