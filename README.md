@@ -123,3 +123,7 @@ int main(void) {
     return EXIT_SUCCESS;
 }
 ```
+The output obtained is :
+```C
+An entity with a player score (score : 100)
+```
