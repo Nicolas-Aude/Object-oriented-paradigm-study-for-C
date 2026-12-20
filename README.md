@@ -127,3 +127,4 @@ The output obtained is :
 ```C
 An entity with a player score (score : 100)
 ```
+# A few tips
