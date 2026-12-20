@@ -31,8 +31,6 @@ classDiagram
     Entity <|-- Player 
 
     class Entity {
-        +int x
-        +int y
         +void (*update)(Entity* self)
         +void (*destroy)(Entity* self)
     }
