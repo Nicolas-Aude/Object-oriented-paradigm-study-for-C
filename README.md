@@ -44,17 +44,4 @@ typedef struct {
     int points;
 } Player;
 ```
-    
-```mermaid
-classDiagram
-    Entity <|-- Player 
-
-    class Entity {
-        +void (*update)(Entity* self)
-        +void (*destroy)(Entity* self)
-    }
-
-    class Player {
-    }
-```mermaid
 
