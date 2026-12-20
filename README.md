@@ -166,3 +166,21 @@ typedef struct Entity Entity;
 typedef struct Player Player;
 #endif
 ```
+### main.c
+```C
+#include <stdlib.h>
+#include <stdio.h>
+#include "Entity.h"
+#include "Player.h"
+
+
+int main(void) {
+    Player player = {
+        .entity.x = 0,
+        .entity.y = 0,
+        .points = 100
+    };
+
+    return EXIT_SUCCESS;
+}
+```
