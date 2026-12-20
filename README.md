@@ -24,4 +24,4 @@ void move(int x, int y, Entity * self) {
 }
 ```
 
-## Inheritance
+## Inheritance & polymorphism
