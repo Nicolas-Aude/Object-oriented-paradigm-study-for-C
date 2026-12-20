@@ -5,3 +5,4 @@ This project aims to implement small-scale applications of the object-oriented p
 Unlike its successor, C++, the C language was not originally designed for an object-oriented paradigm. However, the theories underlying the object-oriented paradigm are independent of their implementation—as demonstrated by UML—making it an interesting exercise to explore how the strengths of this programming style can be leveraged within a very low-level language.
 
 # Main ideas
+Here, we will look at how to emulate the concepts of abstraction, encapsulation, inheritance, and polymorphism.
