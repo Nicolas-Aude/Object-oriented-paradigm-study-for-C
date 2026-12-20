@@ -47,3 +47,38 @@ typedef struct {
 
 ## Polymorphism
 For polymorphism, we will take advantage of the fact that the first element of a structure resides at the same address as the structure itself.
+To see this for yourself, you can look at the following code :
+
+
+```C
+#include <stdlib.h>
+#include <stdio.h>
+
+typedef struct Entity Entity;
+
+struct Entity {
+    int x, y;
+
+    void (*update)(Entity *self);
+    void (*destroy)(Entity *self);
+};
+
+typedef struct {
+    Entity entity;
+    int points;
+} Player;
+
+int main(void) {
+    Player player = {
+        .entity.x = 0,
+        .entity.y = 0,
+        .points = 100
+    };
+    printf("Entity address : %p\n",(void*) &player);
+    printf("Player address : %p\n",(void*) &(player.entity));
+
+
+    return EXIT_SUCCESS;
+}
+
+```
