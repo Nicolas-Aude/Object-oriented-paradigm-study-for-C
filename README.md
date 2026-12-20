@@ -25,3 +25,19 @@ void move(int x, int y, Entity * self) {
 ```
 
 ## Inheritance & polymorphism
+
+```mermaid
+classDiagram
+    Entity <|-- Player 
+
+    class Entity {
+        +int x
+        +int y
+        +void (*update)(Entity* self)
+        +void (*destroy)(Entity* self)
+    }
+
+    class Player {
+        +int points
+    }
+```mermaid
