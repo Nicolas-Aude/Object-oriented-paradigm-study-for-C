@@ -90,7 +90,7 @@ Entity address : 0x7fffac77d2f0
 Player address : 0x7fffac77d2f0
 ```
 
-This will allow us to create Entity-type structures using structures that "inherit" from them. Here is an example :
+This will allow us to create Entity-type structures using structures that "inherit" from them. The only difficulty arises when using a method—or any element not defined in the original class—that requires performing a reverse cast. Here is an example :
 
 ```C
 #include <stdlib.h>
