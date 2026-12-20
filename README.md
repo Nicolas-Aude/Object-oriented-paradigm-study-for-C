@@ -23,3 +23,5 @@ void move(int x, int y, Entity * self) {
     (self->y) += y;
 }
 ```
+
+## Inheritance
