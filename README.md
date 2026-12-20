@@ -25,6 +25,7 @@ void move(int x, int y, Entity * self) {
 ```
 
 ## Inheritance & polymorphism
+    "Always prefer composition over inheritance" initially, we will treat the two as effectively the same.
 
 ```mermaid
 classDiagram
