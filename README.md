@@ -46,4 +46,4 @@ typedef struct {
 ```
 
 ## Polymorphism
-
+For polymorphism, we will take advantage of the fact that the first element of a structure resides at the same address as the structure itself.
