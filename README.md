@@ -149,3 +149,20 @@ We will start by associating each structure with a .c file and a .h file, in ord
     └── main.c
 ```
 One approach is to make each structure instantiable only via a constructor. One trick is to include only a forward declaration of the type in the .h file. This way, the compiler does not know the size of the structure in advance, making it impossible to instantiate it. The structure is then defined in the .c file, along with a constructor that serves as the only means to instantiate the object.
+For example, let’s first try to instantiate a `Player` without a constructor, using this configuration.
+
+### Entity.h
+```C
+#ifndef __ENTITY_H
+#define __ENTITY_H
+typedef struct Entity Entity;
+#endif
+```
+### Player.h
+```C
+#ifndef __PLAYER_H
+#define __PLAYER_H
+#include "Entity.h"
+typedef struct Player Player;
+#endif
+```
