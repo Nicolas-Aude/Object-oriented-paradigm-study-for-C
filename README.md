@@ -26,6 +26,7 @@ void move(int x, int y, Entity * self) {
 
 ## Inheritance & polymorphism
 "Always prefer composition over inheritance" initially, we will treat the two as effectively the same.
+One initial idea is that a structure which inherits from another should contain an instance of the class from which it inherits.
 
 ```mermaid
 classDiagram
