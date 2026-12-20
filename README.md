@@ -128,3 +128,4 @@ The output obtained is :
 An entity with a player score (score : 100)
 ```
 # A few tips
+So far, we have set out some foundations for reflection. In practice, however, maintaining such a structure depends on the developer's rigor. The goal of this section is to present a few tips for making our approach more rigorous.
