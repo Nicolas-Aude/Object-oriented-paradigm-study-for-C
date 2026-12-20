@@ -148,4 +148,4 @@ We will start by associating each structure with a .c file and a .h file, in ord
     ├── Player.c
     └── main.c
 ```
-One approach is to make each structure instantiable only via a constructor.
+One approach is to make each structure instantiable only via a constructor. One trick is to include only a forward declaration of the type in the .h file. This way, the compiler does not know the size of the structure in advance, making it impossible to instantiate it. The structure is then defined in the .c file, along with a constructor that serves as the only means to instantiate the object.
