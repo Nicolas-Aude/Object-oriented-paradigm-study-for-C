@@ -130,6 +130,21 @@ An entity with a player score (score : 100)
 # A few tips
 So far, we have set out some foundations for reflection. In practice, however, maintaining such a structure depends on the developer's rigor. The goal of this section is to present a few tips for making our approach more rigorous.
 
+
+
 ## Constructor
 The risk with this type of declaration is that it is vulnerable from every angle. If you want to build a small object-oriented system in C, you will have to deliberately make things more rigid.
 We will start by associating each structure with a .c file and a .h file, in order to achieve an object-oriented organization similar to that of C++.
+
+```text
+.
+├── Makefile
+├── bin
+├── include
+│   ├── Entity.h
+│   └── Player.h
+└── src
+    ├── Entity.c
+    ├── Player.c
+    └── main.c
+```
