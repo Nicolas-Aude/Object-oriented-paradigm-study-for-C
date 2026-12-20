@@ -7,6 +7,8 @@ Unlike its successor, C++, the C language was not originally designed for an obj
 # Main ideas
 Here, we will look at how to emulate the concepts of abstraction, encapsulation, inheritance, and polymorphism.
 
+The ideal tool for emulating the concept of a class is the structure, combined with the use of function pointers. This approach makes it possible to store both attributes and methods—the latter via pointers. We will then refine our implementation by incorporating a few subtle features of the C language.
+
 ```C
 typedef struct Entity Entity;
 
