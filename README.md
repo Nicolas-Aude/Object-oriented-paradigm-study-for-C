@@ -184,3 +184,7 @@ int main(void) {
     return EXIT_SUCCESS;
 }
 ```
+This leads to the error error: 
+```text
+storage size of ‘player’ isn’t known
+```
