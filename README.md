@@ -36,6 +36,5 @@ classDiagram
     }
 
     class Player {
-        +int points
     }
 ```mermaid
